@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datenschutzerklärung – Quick Summarizer (Overlay)</title>
+  <meta name="description" content="Datenschutzerklärung für die Chrome-Erweiterung Quick Summarizer (Overlay).">
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:900px;margin:40px auto;padding:0 16px;line-height:1.6;color:#1f2937}
+    h1,h2{line-height:1.25} h1{font-size:32px;margin:0 0 8px} h2{margin-top:28px}
+    code{background:#f3f4f6;padding:2px 6px;border-radius:6px}
+    .muted{color:#6b7280}
+    a{color:#2563eb;text-decoration:none} a:hover{text-decoration:underline}
+    ul{margin:8px 0 8px 24px}
+    .box{background:#f9fafb;border:1px solid #e5e7eb;border-radius:12px;padding:14px;margin:16px 0}
+  </style>
+</head>
+<body>
+  <h1>Datenschutzerklärung – Quick Summarizer (Overlay)</h1>
+  <p class="muted">Stand: 2025-08-19</p>
+
+  <p><strong>Quick Summarizer (Overlay)</strong> ist eine Browser-Erweiterung, die markierten Text oder den Hauptinhalt einer Webseite als präzise Stichpunkte zusammenfasst und das Ergebnis im aktuellen Tab anzeigt.</p>
+
+  <h2>Verantwortliche Stelle</h2>
+  <p>Publisher/Entwickler: <strong>[NAME]</strong><br>
+     Kontakt: <strong>[E-MAIL]</strong></p>
+
+  <h2>Welche Daten verarbeitet die Erweiterung?</h2>
+  <ul>
+    <li><strong>Webseiteninhalte</strong> (markierte Textauswahl oder Artikelauszug), ausschließlich zur Erstellung der angeforderten Zusammenfassung.</li>
+    <li><strong>Lokale Einstellungen</strong> (z. B. Provider-Wahl, optionaler API-Key, Timeout, UI-Position/Pin, Quick-Select-Status) – gespeichert in <code>chrome.storage</code> ausschließlich auf Ihrem Gerät.</li>
+    <li><strong>Optionaler lokaler Cache</strong> der letzten Zusammenfassungen (Hash-basiert), um Wiederholungen zu beschleunigen.</li>
+  </ul>
+
+  <div class="box">
+    <strong>Keine Entwickler-Server:</strong> Die Erweiterung betreibt keinen eigenen Server und sendet von sich aus keine Telemetrie oder Tracking-Daten.
+  </div>
+
+  <h2>Verarbeitung und Weitergabe</h2>
+  <p>Die Zusammenfassung erfolgt wahlweise:</p>
+  <ul>
+    <li><strong>Nur lokal (offline):</strong> Der Text wird <em>nicht</em> an Dritte übertragen.</li>
+    <li><strong>Über einen wählbaren KI-Provider (optional):</strong> Wenn Sie in den Optionen OpenAI oder einen generischen REST-Endpoint aktivieren, wird der ausgewählte Text/Artikelauszug ausschließlich zum Zweck der Zusammenfassung an den von Ihnen gewählten Dienst übermittelt (z. B. <code>api.openai.com</code> oder ein eigener Endpoint). Es gelten die Bedingungen des jeweiligen Anbieters.</li>
+  </ul>
+
+  <h2>Speicherdauer</h2>
+  <ul>
+    <li>Lokale Einstellungen &amp; Cache: bis zur Löschung durch Sie (Buttons in den Optionen) oder Neuinstallation.</li>
+    <li>Bei Nutzung eines externen Providers: Es gelten die Speicherfristen des jeweiligen Anbieters.</li>
+  </ul>
+
+  <h2>Rechtsgrundlage &amp; Zweck</h2>
+  <p>Die Verarbeitung erfolgt ausschließlich zur <strong>Funktionsbereitstellung</strong> der Zusammenfassung auf Ihre Anforderung hin (Art. 6 Abs. 1 lit. b DSGVO bzw. gleichwertige Regelungen).</p>
+
+  <h2>Ihre Kontrolle</h2>
+  <ul>
+    <li><strong>Nur-lokal-Modus</strong> wählbar (keine Übertragung an Dritte).</li>
+    <li>Provider jederzeit wechselbar/deaktivierbar; <strong>API-Key</strong> entfernbar.</li>
+    <li><strong>Cache &amp; Einstellungen</strong> in den Optionen löschbar.</li>
+  </ul>
+
+  <h2>Datenkategorien, die <em>nicht</em> erhoben werden</h2>
+  <p>Die Erweiterung erhebt keine personenbezogenen Identitäts-, Gesundheits-, Finanz-, Authentifizierungs- oder Kommunikationsdaten und führt keine Aktivitäts- oder Webprotokoll-Verfolgung durch.</p>
+
+  <h2>Kontakt</h2>
+  <p>Fragen? Kontakt: <strong>[E-MAIL]</strong></p>
+
+  <hr>
+  <p class="muted">Hinweis: Diese Seite beschreibt ausschließlich die Funktionsweise der Erweiterung. Bei Nutzung externer Dienste (z. B. OpenAI/Generic) gelten zusätzlich deren Datenschutzbestimmungen.</p>
+</body>
+</html>
